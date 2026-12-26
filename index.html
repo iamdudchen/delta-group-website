@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Delta Group — Financial technology, AI innovation and intelligent trading solutions.">
+  <title>Delta Group | Technology. Intelligence. Innovation.</title>
+
+  <style>
+    :root {
+      --navy: #081426;
+      --navy-light: #10233d;
+      --gold: #e5ad48;
+      --orange: #f07838;
+      --white: #f5f7fb;
+      --muted: #aab7c9;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--navy);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    header {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 8%;
+      border-bottom: 1px solid rgba(255,255,255,.09);
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .logo span { color: var(--gold); }
+
+    nav {
+      display: flex;
+      gap: 28px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      min-height: 620px;
+      padding: 120px 8%;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(ellipse at 80% 40%, rgba(229,173,72,.13), transparent 45%),
+        linear-gradient(135deg, #081426, #10233d);
+    }
+
+    .hero-content { max-width: 780px; }
+
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 12px;
+      font-weight: bold;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.08;
+      margin-bottom: 25px;
+    }
+
+    h1 span {
+      background: linear-gradient(90deg, var(--gold), var(--orange));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 620px;
+      font-size: 18px;
+      margin-bottom: 35px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 25px;
+      border-radius: 5px;
+      background: linear-gradient(90deg, var(--gold), var(--orange));
+      color: #081426;
+      font-weight: bold;
+      margin-right: 10px;
+      transition: transform .2s;
+    }
+
+    .button:hover { transform: translateY(-3px); }
+
+    .button.secondary {
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+    }
+
+    section { padding: 85px 8%; }
+
+    .section-heading {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 48px;
+    }
+
+    .section-heading h2 {
+      font-size: 36px;
+      margin-bottom: 12px;
+    }
+
+    .section-heading p { color: var(--muted); }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--navy-light);
+      border: 1px solid rgba(255,255,255,.09);
+      padding: 30px;
+      border-radius: 10px;
+      transition: transform .2s, border-color .2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+    }
+
+    .card .number {
+      color: var(--gold);
+      font-size: 13px;
+      letter-spacing: 2px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 { margin-bottom: 12px; font-size: 21px; }
+    .card p { color: var(--muted); font-size: 14px; }
+
+    .product {
+      background: linear-gradient(135deg, #10233d, #172b45);
+      text-align: center;
+    }
+
+    .product h2 {
+      font-size: clamp(30px, 5vw, 48px);
+      margin-bottom: 15px;
+    }
+
+    .product h2 span { color: var(--gold); }
+
+    .product p {
+      color: var(--muted);
+      max-width: 680px;
+      margin: 0 auto 28px;
+    }
+
+    .tagline {
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 3px;
+      margin-bottom: 25px;
+    }
+
+    .about {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .about p { color: var(--muted); }
+
+    .contact { text-align: center; }
+
+    footer {
+      padding: 30px 8%;
+      text-align: center;
+      border-top: 1px solid rgba(255,255,255,.09);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 760px) {
+      header { flex-direction: column; gap: 15px; }
+      nav { gap: 15px; flex-wrap: wrap; justify-content: center; }
+      .hero { padding: 85px 7%; min-height: 540px; }
+      section { padding: 65px 7%; }
+      .cards { grid-template-columns: 1fr; }
+      .button { margin-bottom: 12px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a href="#" class="logo">DELTA <span>GROUP</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#solutions">Solutions</a>
+    <a href="#phoenix">Phoenix EA</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="eyebrow">Technology · Intelligence · Innovation</div>
+      <h1>Building the Future of <span>Financial Technology.</span></h1>
+      <p>
+        Delta Group is developing technology-driven solutions
+        across artificial intelligence, financial technology
+        and intelligent trading systems.
+      </p>
+      <a href="#solutions" class="button">Explore Our Solutions</a>
+      <a href="#about" class="button secondary">Discover Delta Group</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <div class="eyebrow">Who We Are</div>
+      <h2>Technology with a Purpose.</h2>
+      <p>
+        Our vision is to build an integrated technology company
+        that combines intelligent automation, advanced software
+        and financial technology. We are focused on developing
+        practical solutions designed for a connected global economy.
+      </p>
+    </div>
+  </section>
+
+  <section id="solutions">
+    <div class="section-heading">
+      <div class="eyebrow">Our Focus</div>
+      <h2>Our Technology Ecosystem</h2>
+      <p>Building connected solutions for the next generation of business.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="number">01 / ARTIFICIAL INTELLIGENCE</div>
+        <h3>DELTA AI</h3>
+        <p>
+          Developing intelligent AI systems, automation
+          and specialized digital agents for business operations.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="number">02 / FINANCIAL TECHNOLOGY</div>
+        <h3>Financial Technology</h3>
+        <p>
+          Exploring technology-driven financial services,
+          digital infrastructure and connected business solutions.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="number">03 / TRADING TECHNOLOGY</div>
+        <h3>Intelligent Trading</h3>
+        <p>
+          Developing algorithmic trading software and
+          technology designed for systematic market analysis.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="product" id="phoenix">
+    <div class="eyebrow">Our Trading Technology</div>
+    <h2><span>PHOENIX</span> QUANTUM PRO EA</h2>
+    <div class="tagline">PRECISION · QUANTUM EDGE · CONSISTENT RESULTS</div>
+    <p>
+      An algorithmic trading Expert Advisor developed
+      for the MetaTrader 4 platform. Explore our trading
+      technology and follow the development of Phoenix Quantum Pro.
+    </p>
+    <a href="#contact" class="button">Product Information</a>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="eyebrow">Connect With Us</div>
+    <h2>Let's Build the Future Together.</h2>
+    <p style="color:var(--muted); margin:15px 0 25px;">
+      Contact Delta Group for business and product inquiries.
+    </p>
+    <a href="mailto:contact@YOUR-DOMAIN.com" class="button">
+      Contact Delta Group
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Delta Group. All rights reserved.</p>
+  <p>Technology. Intelligence. Innovation.</p>
+</footer>
+
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>

@@ -368,6 +368,99 @@ footer a {
         min-height: 520px;
     }
 }
+
+/* PHOENIX QUANTUM PRO EA PRICING */
+
+.pricing {
+    background: #081426;
+    text-align: center;
+}
+
+.pricing > .container > p {
+    color: var(--muted);
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    align-items: stretch;
+}
+
+.pricing-card {
+    background: var(--navy-light);
+    border: 1px solid rgba(229,173,72,0.2);
+    border-radius: 12px;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pricing-card.featured {
+    border: 2px solid var(--gold);
+    box-shadow: 0 0 25px rgba(229,173,72,0.12);
+}
+
+.pricing-card h3 {
+    color: #fff;
+    margin: 15px 0;
+}
+
+.price {
+    color: var(--gold);
+    font-size: 42px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.price span {
+    font-size: 16px;
+    color: var(--muted);
+}
+
+.pricing-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.launch-counter {
+    width: 100%;
+    margin: 22px 0;
+    padding: 18px 12px;
+    border-radius: 8px;
+    background: rgba(229,173,72,0.08);
+    border: 1px solid rgba(229,173,72,0.3);
+}
+
+.launch-counter h4 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.launch-counter strong {
+    color: var(--gold);
+    font-size: 28px;
+}
+
+.pricing-note {
+    font-size: 12px !important;
+    margin-bottom: 20px !important;
+}
+
+.pricing-card .btn {
+    margin-top: auto;
+}
+
+@media(max-width: 800px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+}
+    
 </style>
 </head>
 

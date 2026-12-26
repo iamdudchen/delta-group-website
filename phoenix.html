@@ -403,7 +403,17 @@ footer a {
     border: 2px solid var(--gold);
     box-shadow: 0 0 25px rgba(229,173,72,0.12);
 }
+.pricing-card {
+    transition: transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
 
+.pricing-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+    box-shadow: 0 0 25px rgba(229,173,72,0.25);
+}
 .pricing-card h3 {
     color: #fff;
     margin: 15px 0;

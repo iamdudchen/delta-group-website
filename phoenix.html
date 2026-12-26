@@ -1,0 +1,681 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover Phoenix Quantum Pro EA by Delta Group — algorithmic trading technology for MetaTrader 4.">
+<title>Phoenix Quantum Pro EA | Delta Group</title>
+
+<style>
+:root {
+    --navy: #081426;
+    --navy-light: #10213a;
+    --gold: #e5ad48;
+    --orange: #f07838;
+    --white: #ffffff;
+    --muted: #aab7c9;
+    --cyan: #48d6e8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--navy);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+header {
+    background: rgba(8, 20, 38, 0.97);
+    border-bottom: 1px solid rgba(229,173,72,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    min-height: 610px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at 50% 35%, rgba(229,173,72,0.14), transparent 55%),
+        linear-gradient(135deg, #081426, #10213a);
+    padding: 90px 0;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 76px);
+    line-height: 1.12;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, var(--gold), var(--orange));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.tagline {
+    color: var(--cyan);
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin: 25px 0;
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 700px;
+    margin: auto;
+    font-size: 17px;
+}
+
+.actions {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, var(--gold), var(--orange));
+    color: #081426;
+}
+
+.btn-secondary {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 85px 0;
+}
+
+.section-label {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: clamp(29px, 4vw, 43px);
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.section-intro {
+    color: var(--muted);
+    max-width: 720px;
+    margin-bottom: 40px;
+}
+
+.overview {
+    background: #0c1a30;
+}
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.overview p {
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+.info-panel {
+    background: var(--navy-light);
+    border: 1px solid rgba(229,173,72,0.25);
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.info-panel h3 {
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    font-size: 14px;
+}
+
+.info-row span:first-child {
+    color: var(--muted);
+}
+
+.info-row span:last-child {
+    text-align: right;
+    font-weight: bold;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    background: var(--navy-light);
+    border: 1px solid rgba(229,173,72,0.16);
+    border-radius: 10px;
+    padding: 28px;
+    transition: 0.2s;
+}
+
+.feature-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-4px);
+}
+
+.feature-number {
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.process {
+    background: #0c1a30;
+}
+
+.process-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.process-item {
+    padding: 25px;
+    background: var(--navy-light);
+    border-radius: 8px;
+    border-top: 3px solid var(--gold);
+}
+
+.process-item strong {
+    display: block;
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.process-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.risk-box {
+    background: rgba(240,120,56,0.08);
+    border: 1px solid rgba(240,120,56,0.4);
+    border-radius: 10px;
+    padding: 28px;
+    margin-top: 35px;
+}
+
+.risk-box h3 {
+    color: var(--orange);
+    margin-bottom: 12px;
+}
+
+.risk-box p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.cta {
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center, rgba(229,173,72,0.12), transparent 65%);
+}
+
+.cta p {
+    color: var(--muted);
+    max-width: 650px;
+    margin: 0 auto 28px;
+}
+
+footer {
+    border-top: 1px solid rgba(229,173,72,0.2);
+    padding: 30px 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+footer a {
+    color: var(--gold);
+}
+
+@media(max-width: 800px) {
+    .overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        padding: 18px 0;
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+@media(max-width: 520px) {
+    .features-grid,
+    .process-list {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 520px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <a class="logo" href="index.html">DELTA GROUP</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#solutions">Solutions</a>
+                <a href="#overview">Product</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="container">
+        <div class="eyebrow">DELTA GROUP · TRADING TECHNOLOGY</div>
+
+        <h1>
+            PHOENIX<br>
+            <span>QUANTUM PRO EA</span>
+        </h1>
+
+        <div class="tagline">
+            PRECISION · QUANTUM EDGE · CONSISTENT RESULTS
+        </div>
+
+        <p>
+            Intelligent algorithmic trading technology designed
+            for MetaTrader 4, combining systematic market analysis,
+            automated execution and structured risk management.
+        </p>
+
+        <div class="actions">
+            <a href="#overview" class="btn btn-primary">
+                Explore the Technology
+            </a>
+
+            <a href="#contact" class="btn btn-secondary">
+                Contact Delta Group
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="overview" id="overview">
+    <div class="container">
+        <div class="overview-grid">
+
+            <div>
+                <div class="section-label">01 / PRODUCT OVERVIEW</div>
+
+                <h2>Engineered for Systematic Trading.</h2>
+
+                <p>
+                    Phoenix Quantum Pro EA is an algorithmic
+                    trading Expert Advisor developed by Delta Group
+                    for the MetaTrader 4 environment.
+                </p>
+
+                <p>
+                    Its development focuses on systematic market
+                    analysis, automated trade management and
+                    structured risk controls.
+                </p>
+
+                <p>
+                    Our objective is to develop trading technology
+                    that provides a disciplined and configurable
+                    trading experience.
+                </p>
+            </div>
+
+            <div class="info-panel">
+                <h3>PRODUCT PROFILE</h3>
+
+                <div class="info-row">
+                    <span>Product</span>
+                    <span>Phoenix Quantum Pro EA</span>
+                </div>
+
+                <div class="info-row">
+                    <span>Developer</span>
+                    <span>Delta Group</span>
+                </div>
+
+                <div class="info-row">
+                    <span>Platform</span>
+                    <span>MetaTrader 4</span>
+                </div>
+
+                <div class="info-row">
+                    <span>Technology</span>
+                    <span>Algorithmic Trading</span>
+                </div>
+
+                <div class="info-row">
+                    <span>Product Type</span>
+                    <span>Expert Advisor</span>
+                </div>
+
+                <div class="info-row">
+                    <span>Availability</span>
+                    <span>Contact for Information</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="features">
+    <div class="container">
+
+        <div class="section-label">02 / CORE CAPABILITIES</div>
+
+        <h2>Technology Built Around Discipline.</h2>
+
+        <p class="section-intro">
+            Phoenix Quantum Pro EA is being developed around
+            multiple components designed to support systematic
+            trading and automated position management.
+        </p>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-number">CAPABILITY 01</div>
+                <h3>Market Analysis</h3>
+                <p>
+                    Technical market analysis designed to identify
+                    trading conditions and potential opportunities.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-number">CAPABILITY 02</div>
+                <h3>Automated Execution</h3>
+                <p>
+                    Automated trade execution within the configured
+                    strategy parameters and broker environment.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-number">CAPABILITY 03</div>
+                <h3>Risk Management</h3>
+                <p>
+                    Risk-control mechanisms designed to help
+                    manage exposure and trading activity.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-number">CAPABILITY 04</div>
+                <h3>Position Management</h3>
+                <p>
+                    Automated position monitoring and management
+                    based on configured trading rules.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-number">CAPABILITY 05</div>
+                <h3>Adaptive Technology</h3>
+                <p>
+                    Development of adaptive components intended
+                    to respond to changing market conditions.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-number">CAPABILITY 06</div>
+                <h3>Trade Monitoring</h3>
+                <p>
+                    Structured monitoring of trading activity,
+                    execution events and strategy behavior.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="process" id="how-it-works">
+    <div class="container">
+
+        <div class="section-label">03 / GETTING STARTED</div>
+
+        <h2>How the Technology Works.</h2>
+
+        <p class="section-intro">
+            The intended product workflow is designed to make
+            installation and operation straightforward.
+        </p>
+
+        <div class="process-list">
+
+            <div class="process-item">
+                <strong>01</strong>
+                <h3>Product Inquiry</h3>
+                <p>
+                    Contact Delta Group for product details,
+                    availability and licensing information.
+                </p>
+            </div>
+
+            <div class="process-item">
+                <strong>02</strong>
+                <h3>Installation</h3>
+                <p>
+                    Install the Expert Advisor within a compatible
+                    MetaTrader 4 environment.
+                </p>
+            </div>
+
+            <div class="process-item">
+                <strong>03</strong>
+                <h3>Configuration</h3>
+                <p>
+                    Review the strategy settings, risk parameters
+                    and trading environment before operation.
+                </p>
+            </div>
+
+            <div class="process-item">
+                <strong>04</strong>
+                <h3>Monitoring</h3>
+                <p>
+                    Monitor system operation and account exposure
+                    while the Expert Advisor is running.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="risk-box">
+            <h3>Important Risk Disclosure</h3>
+
+            <p>
+                Foreign exchange and leveraged trading involve
+                substantial risk and may not be suitable for all
+                investors. You may lose some or all of your invested
+                capital. Past performance does not guarantee future
+                results. No profit or return is guaranteed by
+                Phoenix Quantum Pro EA or Delta Group.
+            </p>
+
+            <p style="margin-top:12px;">
+                Always understand the risks, test trading software
+                in a demo environment and use appropriate risk
+                controls before considering live trading.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="cta" id="contact">
+    <div class="container">
+
+        <div class="section-label">04 / CONNECT WITH DELTA GROUP</div>
+
+        <h2>Discover Phoenix Quantum Pro EA.</h2>
+
+        <p>
+            Interested in product information, licensing,
+            availability or technical inquiries?
+            Contact our team.
+        </p>
+
+        <a class="btn btn-primary"
+           href="mailto:deltagroup257@outlook.com?subject=Phoenix%20Quantum%20Pro%20EA%20Inquiry">
+            Contact Delta Group
+        </a>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <p>
+            © <span id="year"></span> Delta Group.
+            All rights reserved.
+        </p>
+
+        <p style="margin-top:8px;">
+            <a href="index.html">Delta Group Home</a>
+            · Technology. Intelligence. Innovation.
+        </p>
+    </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>

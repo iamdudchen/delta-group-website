@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+
+    <title>Verify Email | Phoenix Quantum Pro EA</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            background: #0A1628;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+
+        .verification-card {
+            width: 100%;
+            max-width: 520px;
+            padding: 42px 30px;
+            text-align: center;
+            background: #13243A;
+            border: 1px solid #263D56;
+            border-radius: 14px;
+            box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+        }
+
+        .brand {
+            color: #F5B642;
+            font-size: 25px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            margin-top: 8px;
+            color: #AAB8C8;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        .divider {
+            width: 65px;
+            height: 3px;
+            margin: 28px auto;
+            background: #F5B642;
+            border: 0;
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        #message {
+            color: #C5D0DD;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        .status {
+            margin: 25px 0;
+            color: #F5B642;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 35px;
+            color: #8193A8;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="verification-card">
+
+        <div class="brand">PHOENIX</div>
+        <div class="subtitle">QUANTUM PRO EA</div>
+
+        <hr class="divider">
+
+        <h2>Email Verification</h2>
+
+        <div id="status" class="status">
+            VERIFYING YOUR EMAIL...
+        </div>
+
+        <p id="message">
+            Please wait while DELTA CORE securely verifies your
+            email address.
+        </p>
+
+        <div class="footer">
+            DELTA GROUP<br>
+            Technology · Intelligence · Innovation
+        </div>
+
+    </main>
+
+    <script>
+        // Configure this after DELTA CORE is deployed publicly.
+        const API_BASE_URL = "https://YOUR-DELTA-CORE-DOMAIN";
+
+        async function verifyEmail() {
+            const status = document.getElementById("status");
+            const message = document.getElementById("message");
+
+            const token = new URLSearchParams(
+                window.location.hash.substring(1)
+            ).get("token");
+
+            // Remove the token from the visible browser URL.
+            window.history.replaceState(
+                null,
+                document.title,
+                window.location.pathname + window.location.search
+            );
+
+            if (!token) {
+                status.textContent = "VERIFICATION LINK INVALID";
+                message.textContent =
+                    "No verification token was found. Please open " +
+                    "the original verification email.";
+                return;
+            }
+
+            if (API_BASE_URL.includes("YOUR-DELTA-CORE-DOMAIN")) {
+                status.textContent = "VERIFICATION SERVICE NOT YET LIVE";
+                message.textContent =
+                    "Your verification link is ready, but the " +
+                    "verification service is not publicly deployed yet.";
+                return;
+            }
+
+            try {
+                const response = await fetch(
+                    `${API_BASE_URL}/phoenix/auth/verify-email`,
+                    {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json"
+                        },
+                        body: JSON.stringify({
+                            token: token
+                        })
+                    }
+                );
+
+                const result = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(
+                        result.detail ||
+                        "The verification link is invalid or expired."
+                    );
+                }
+
+                status.textContent = "EMAIL VERIFIED SUCCESSFULLY";
+
+                message.textContent =
+                    "Congratulations! Your Phoenix Quantum Pro EA " +
+                    "account email has been successfully verified.";
+
+                status.style.color = "#43D19E";
+
+            } catch (error) {
+                status.textContent = "VERIFICATION UNSUCCESSFUL";
+                message.textContent =
+                    error.message ||
+                    "Something went wrong. Please try again later.";
+                status.style.color = "#FF7777";
+            }
+        }
+
+        verifyEmail();
+    </script>
+
+</body>
+</html>

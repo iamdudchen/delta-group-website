@@ -1,0 +1,448 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <meta name="description" content="Create your Phoenix Quantum Pro EA customer account with Delta Group.">
+
+    <title>Create Account | Phoenix Quantum Pro EA</title>
+
+    <style>
+        :root {
+            --navy: #081426;
+            --navy-light: #13243A;
+            --gold: #E5AD48;
+            --orange: #F07838;
+            --white: #FFFFFF;
+            --muted: #AAB7C9;
+            --cyan: #48D6E8;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding: 35px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--navy);
+            color: var(--white);
+            font-family: Arial, sans-serif;
+        }
+
+        .registration-card {
+            width: 100%;
+            max-width: 540px;
+            padding: 38px 32px;
+            background: var(--navy-light);
+            border: 1px solid rgba(229, 173, 72, 0.3);
+            border-radius: 14px;
+            box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+        }
+
+        .brand {
+            text-align: center;
+            color: var(--gold);
+            font-size: 27px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            margin-top: 7px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 11px;
+            letter-spacing: 3px;
+        }
+
+        .divider {
+            width: 65px;
+            height: 3px;
+            margin: 25px auto;
+            background: var(--gold);
+            border: 0;
+        }
+
+        h1 {
+            margin-bottom: 8px;
+            text-align: center;
+            font-size: 27px;
+        }
+
+        .intro {
+            margin-bottom: 28px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #344B65;
+            border-radius: 6px;
+            background: #081426;
+            color: var(--white);
+            font-size: 14px;
+        }
+
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        .password-note {
+            margin-top: 7px;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin: 22px 0;
+        }
+
+        .checkbox-group input {
+            width: auto;
+            margin-top: 4px;
+            accent-color: var(--gold);
+        }
+
+        .checkbox-group label {
+            margin: 0;
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.6;
+            font-weight: normal;
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 6px;
+            background: linear-gradient(90deg, var(--gold), var(--orange));
+            color: var(--navy);
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .submit-button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        #status {
+            display: none;
+            margin-top: 20px;
+            padding: 14px;
+            border-radius: 6px;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        #status.success {
+            display: block;
+            background: rgba(67, 209, 158, 0.12);
+            border: 1px solid #43D19E;
+            color: #43D19E;
+        }
+
+        #status.error {
+            display: block;
+            background: rgba(255, 119, 119, 0.12);
+            border: 1px solid #FF7777;
+            color: #FF9999;
+        }
+
+        .login-link {
+            margin-top: 24px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .login-link a,
+        .back-link {
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            color: #8193A8;
+            font-size: 11px;
+            line-height: 1.7;
+        }
+
+        @media(max-width: 480px) {
+            .registration-card {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="registration-card">
+
+    <div class="brand">PHOENIX</div>
+    <div class="subtitle">QUANTUM PRO EA</div>
+
+    <hr class="divider">
+
+    <h1>Create Your Account</h1>
+
+    <p class="intro">
+        Join the Delta Group customer platform.
+        Create your account to get started.
+    </p>
+
+    <form id="registration-form">
+
+        <div class="form-group">
+            <label for="first_name">First Name</label>
+            <input
+                type="text"
+                id="first_name"
+                name="first_name"
+                maxlength="100"
+                autocomplete="given-name"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="last_name">Last Name</label>
+            <input
+                type="text"
+                id="last_name"
+                name="last_name"
+                maxlength="100"
+                autocomplete="family-name"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                maxlength="254"
+                autocomplete="email"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="country">Country</label>
+            <input
+                type="text"
+                id="country"
+                name="country"
+                maxlength="100"
+                autocomplete="country-name"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                minlength="12"
+                maxlength="128"
+                autocomplete="new-password"
+                required>
+
+            <p class="password-note">
+                Password must contain at least 12 characters.
+            </p>
+        </div>
+
+        <div class="form-group">
+            <label for="confirm_password">Confirm Password</label>
+            <input
+                type="password"
+                id="confirm_password"
+                name="confirm_password"
+                minlength="12"
+                maxlength="128"
+                autocomplete="new-password"
+                required>
+        </div>
+
+        <div class="checkbox-group">
+            <input
+                type="checkbox"
+                id="marketing_opt_in"
+                name="marketing_opt_in">
+
+            <label for="marketing_opt_in">
+                I agree to receive optional product updates,
+                news and marketing communications from Delta Group.
+                I understand that this consent is optional.
+            </label>
+        </div>
+
+        <button
+            type="submit"
+            class="submit-button"
+            id="submit-button">
+            CREATE ACCOUNT
+        </button>
+
+    </form>
+
+    <div id="status" role="status" aria-live="polite"></div>
+
+    <div class="login-link">
+        Already have an account?
+        <a href="login.html">Login</a>
+    </div>
+
+    <div class="login-link">
+        <a class="back-link" href="phoenix.html">
+            Return to Phoenix
+        </a>
+    </div>
+
+    <div class="footer">
+        DELTA GROUP<br>
+        Technology · Intelligence · Innovation
+    </div>
+
+</main>
+
+<script>
+    /*
+       Production API URL will be configured after
+       DELTA CORE is deployed to the separate cloud VPS.
+
+       Do not use localhost for public customers.
+    */
+
+    const API_BASE_URL = "";
+
+    const form = document.getElementById("registration-form");
+    const statusBox = document.getElementById("status");
+    const submitButton = document.getElementById("submit-button");
+
+    form.addEventListener("submit", async function(event) {
+        event.preventDefault();
+
+        statusBox.className = "";
+        statusBox.textContent = "";
+        statusBox.style.display = "none";
+
+        const firstName = document.getElementById("first_name").value.trim();
+        const lastName = document.getElementById("last_name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const country = document.getElementById("country").value.trim();
+        const password = document.getElementById("password").value;
+        const confirmPassword = document.getElementById("confirm_password").value;
+        const marketingOptIn = document.getElementById("marketing_opt_in").checked;
+
+        if (password !== confirmPassword) {
+            showStatus("error", "Your passwords do not match.");
+            return;
+        }
+
+        if (password.length < 12 || password.length > 128) {
+            showStatus("error", "Password must contain between 12 and 128 characters.");
+            return;
+        }
+
+        if (!API_BASE_URL) {
+            showStatus(
+                "error",
+                "Online registration is not yet available. Please check back when the Phoenix customer platform launches."
+            );
+            return;
+        }
+
+        submitButton.disabled = true;
+        submitButton.textContent = "CREATING ACCOUNT...";
+
+        try {
+            const response = await fetch(
+                `${API_BASE_URL}/phoenix/auth/register`,
+                {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        first_name: firstName,
+                        last_name: lastName,
+                        email: email,
+                        password: password,
+                        country: country,
+                        marketing_opt_in: marketingOptIn
+                    })
+                }
+            );
+
+            const result = await response.json();
+
+            if (!response.ok) {
+                throw new Error(
+                    response.status === 409
+                        ? "We could not complete registration with those details. Please check your email or contact support."
+                        : result.detail || "Registration could not be completed."
+                );
+            }
+
+            form.reset();
+
+            showStatus(
+                "success",
+                "Your account has been created. Please check your email for the Phoenix verification link before signing in."
+            );
+
+        } catch (error) {
+            showStatus(
+                "error",
+                error.message || "Unable to connect to the registration service."
+            );
+        } finally {
+            submitButton.disabled = false;
+            submitButton.textContent = "CREATE ACCOUNT";
+        }
+    });
+
+    function showStatus(type, message) {
+        statusBox.className = type;
+        statusBox.textContent = message;
+        statusBox.style.display = "block";
+    }
+</script>
+
+</body>
+</html>
+```
